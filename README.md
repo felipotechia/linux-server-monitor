@@ -82,4 +82,4 @@ These are other script bundles from the same author:
 ## Author
 
 **Felipe Cortez** · [@felipotech](https://tiktok.com/@felipotech)
-[felipotech.com](https://felipotech.com) · [Script bundles store](https://felipotech.lemonsqueezy.com)
+[felipotech.com](https://sales.felipotech.com) · [Script bundles store](https://felipotech.lemonsqueezy.com)
